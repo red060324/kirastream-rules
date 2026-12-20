@@ -1,0 +1,50 @@
+[
+  {
+    "name": "AGE",
+    "upstream": "1a72207d3ad5cd62446d9a3a5ef1b4a67b668b04",
+    "accepted": "8bc0be9a1d996ce1677a56633c2973aa3ffc5894e44a11b0b95cfc03f8328c59",
+    "local": "8bc0be9a1d996ce1677a56633c2973aa3ffc5894e44a11b0b95cfc03f8328c59",
+    "version": "1.6",
+    "lastUpdate": 1797303892628
+  },
+  {
+    "name": "DM84",
+    "upstream": "1a72207d3ad5cd62446d9a3a5ef1b4a67b668b04",
+    "accepted": "dea577b8311f5932f153b2e96f63578be227989cf8ca2105809595d5be2ba7e1",
+    "local": "dea577b8311f5932f153b2e96f63578be227989cf8ca2105809595d5be2ba7e1",
+    "version": "1.5",
+    "lastUpdate": 1797303892628
+  },
+  {
+    "name": "giriGiriLove",
+    "upstream": "1a72207d3ad5cd62446d9a3a5ef1b4a67b668b04",
+    "accepted": "5b5f016e91dc5cd211875e839fb6285c12ff54de98c1d54025c3bc9c1c475f52",
+    "local": "5b5f016e91dc5cd211875e839fb6285c12ff54de98c1d54025c3bc9c1c475f52",
+    "version": "2.7",
+    "lastUpdate": 1797303892628
+  },
+  {
+    "name": "LMM",
+    "upstream": "1a72207d3ad5cd62446d9a3a5ef1b4a67b668b04",
+    "accepted": "9ab0eb691a3ab6315910cc7559d65b7778d18239db1ca26f50497dd07f06306e",
+    "local": "9ab0eb691a3ab6315910cc7559d65b7778d18239db1ca26f50497dd07f06306e",
+    "version": "2.7",
+    "lastUpdate": 1797303892628
+  },
+  {
+    "name": "mgnacg",
+    "upstream": "1a72207d3ad5cd62446d9a3a5ef1b4a67b668b04",
+    "accepted": "bd4fd6daed5f8d3e282c8ce0c4d74d8f689f0d8586ea7e7c97eeb652f8a434b8",
+    "local": "bd4fd6daed5f8d3e282c8ce0c4d74d8f689f0d8586ea7e7c97eeb652f8a434b8",
+    "version": "1.2",
+    "lastUpdate": 1797303892628
+  },
+  {
+    "name": "moonci",
+    "upstream": "1a72207d3ad5cd62446d9a3a5ef1b4a67b668b04",
+    "accepted": "2e03d2f8bc315112c2c0f60658e8049142e9f92e00f6942b7962a5db28ba18bc",
+    "local": "2e03d2f8bc315112c2c0f60658e8049142e9f92e00f6942b7962a5db28ba18bc",
+    "version": "1.1",
+    "lastUpdate": 1797303892628
+  }
+]

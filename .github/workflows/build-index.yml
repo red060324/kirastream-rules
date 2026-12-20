@@ -1,30 +1,24 @@
-name: Build Rules Index
-
+name: Verify rule catalogue
 on:
   push:
     branches: [main]
-    paths:
-      - "*.json"
-      - "!index.json"
+  pull_request:
   workflow_dispatch:
-
 permissions:
-  contents: write
-
+  contents: read
 jobs:
-  generate:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
         with:
-          node-version: "22"
-      - name: Validate rules & generate index.json
-        run: node scripts/generate_index.mjs
-      - name: Commit updated index.json
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.json
-          git diff --cached --quiet || git commit -m "chore: update rules index.json"
-          git push
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        if: github.event_name == 'pull_request'
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: baseline
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s scripts && python3 -B scripts/rules.py
+      - if: github.event_name == 'pull_request'
+        run: python3 -B scripts/rules.py --base baseline
