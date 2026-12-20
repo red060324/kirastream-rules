@@ -4,41 +4,47 @@
     "version": "1.6",
     "useNativePlayer": true,
     "author": "",
-    "lastUpdate": 1797303892628
+    "lastUpdate": 1797303892628,
+    "sha256": "4a5088755cb68aa59434a738c18737aa857ee5116f59939aaf35f8a459e8a35c"
   },
   {
     "name": "DM84",
     "version": "1.5",
     "useNativePlayer": true,
     "author": "",
-    "lastUpdate": 1797303892628
+    "lastUpdate": 1797303892628,
+    "sha256": "f154f8bf0e1b3fd019980e0a198d3baba3658f5a7992eb0039072d0703d17049"
   },
   {
     "name": "giriGiriLove",
     "version": "2.7",
     "useNativePlayer": true,
     "author": "",
-    "lastUpdate": 1797303892628
+    "lastUpdate": 1797303892628,
+    "sha256": "2942daec6b6f09009e562bffef81cd8220cdb47362da5afa3614d6870a496a89"
   },
   {
     "name": "LMM",
     "version": "2.7",
     "useNativePlayer": true,
     "author": "",
-    "lastUpdate": 1797303892628
+    "lastUpdate": 1797303892628,
+    "sha256": "b422ae8b945a7f45ebed128ba595992c896967e9444374eb7713b32a89301c79"
   },
   {
     "name": "mgnacg",
     "version": "1.2",
     "useNativePlayer": true,
     "author": "",
-    "lastUpdate": 1797303892628
+    "lastUpdate": 1797303892628,
+    "sha256": "d05577fa17b4ec0c2bb625c5c37596eaca2aebaf1563b5d70bab2546b80a7c9b"
   },
   {
     "name": "moonci",
     "version": "1.1",
     "useNativePlayer": true,
     "author": "",
-    "lastUpdate": 1797303892628
+    "lastUpdate": 1797303892628,
+    "sha256": "0b5fb0b59b4ebadf8354d626e36edb25a47917af4f553777277b0485f3d17e12"
   }
 ]
