@@ -1,0 +1,9 @@
+{
+  "action": "remove",
+  "digest": "dea577b8311f5932f153b2e96f63578be227989cf8ca2105809595d5be2ba7e1",
+  "date": "2026-12-22",
+  "region": "CN",
+  "client": "KiraStream rule probe (Python urllib)",
+  "authorization": "Maintainer explicitly approved removing broken source DM84 on 2026-12-22",
+  "reason": "Three independent live probes against DM84 search endpoint returned Connection reset by peer (~0.21-2.05s)"
+}

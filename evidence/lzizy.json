@@ -1,0 +1,13 @@
+{
+  "digest": "47c6397e1b7abe2ee74426c36e82506f73f0097e9b5c9a9a0e70410b64559d71",
+  "upstream": "c825b5b49d1628c4d56687f619da5ce740a17cae",
+  "date": "2026-12-22",
+  "region": "CN",
+  "client": "KiraStream API rule engine probe",
+  "authorization": "Upstream Predidit/KazumiRules MIT license verified; maintainer approved adding verified sources",
+  "search": "Positive query returned 20 JSON hits via provide/vod API (~0.89s)",
+  "empty": "Nonexistent keyword query returned 0 items cleanly",
+  "episode": "Detail API returned delimited episode list with direct HLS URLs",
+  "route": "2 routes parsed (liangzi, lzm3u8)",
+  "firstFrame": "Direct m3u8 stream verified HTTP 200 valid #EXTM3U master playlist (1080x608 HLS stream)"
+}
