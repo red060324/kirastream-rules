@@ -129,6 +129,23 @@ def prepare(root, upstream, commit, timestamp, selected):
     return list(changed)
 
 
+def remove_rules(root, selected):
+    tracked = read(root/"scripts/tracked.json")
+    old = named(tracked)
+    require(selected and len(selected) == len(set(selected)), "specify unique rule names")
+    require(set(selected) <= set(old), "selected rule missing from tracked")
+    build(root, tracked, {})
+    remaining = [row for row in tracked if row["name"] not in selected]
+    index = build(root, remaining, {})
+    for name in selected:
+        target = root / (name + ".json")
+        require(not target.is_symlink() and target.is_file(), "unsafe destination")
+        target.unlink()
+    (root/"scripts/tracked.json").write_bytes(encode(remaining))
+    (root/"index.json").write_bytes(index)
+    return list(selected)
+
+
 def check(root, base=None):
     tracked = read(root/"scripts/tracked.json")
     names = named(tracked)
@@ -137,8 +154,17 @@ def check(root, base=None):
     if base is None:
         return
     original = named(read(base/"index.json"))
-    require(list(names)[:len(original)] == list(original), "cannot remove or reorder existing rules")
-    new_count = len(names) - len(original)
+    kept = [n for n in original if n in names]
+    removed = [n for n in original if n not in names]
+    require(list(names)[:len(kept)] == kept, "cannot reorder existing rules")
+    for name in removed:
+        old_rule = read(base/(name+".json"))
+        proof = read(root/"evidence"/(name+".json"))
+        require(proof.get("action") == "remove" and proof.get("digest") == semantic(old_rule),
+                f"{name}: missing or obsolete removal evidence")
+        for key in ["date", "region", "client", "authorization", "reason"]:
+            require(isinstance(proof.get(key), str) and proof[key].strip(), f"{name}: missing {key} evidence")
+    new_count = len(names) - len(kept)
     require(new_count != 1, "expansion requires multiple independent additions")
     sites = set()
     for name, entry in names.items():
@@ -164,10 +190,14 @@ if __name__ == "__main__":
     cli.add_argument("--base", type=Path)
     cli.add_argument("--upstream", type=Path)
     cli.add_argument("--select", nargs="+")
+    cli.add_argument("--remove", nargs="+")
     opts = cli.parse_args()
     root = Path.cwd()
     require(bool(opts.upstream) == bool(opts.select), "--upstream requires explicit --select names")
-    if opts.upstream:
+    require(not (opts.remove and opts.upstream), "cannot combine --remove and --upstream")
+    if opts.remove:
+        print("Removed", remove_rules(root, opts.remove))
+    elif opts.upstream:
         def git(*args):
             return subprocess.check_output(["git", "-C", str(opts.upstream), *args], text=True).strip()
         require(not git("status", "--porcelain"), "dirty upstream")

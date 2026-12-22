@@ -2,7 +2,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import shutil
 import unittest
-from rules import build, check, encode, prepare, read, semantic
+from rules import build, check, encode, prepare, read, remove_rules, semantic
 
 
 class CandidateTests(unittest.TestCase):
@@ -113,3 +113,21 @@ class CandidateTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "missing " + field):
                 check(self.root,self.base)
             self.assertEqual(read(self.base/"A.json"), self.rule)
+
+    def test_removal_requires_evidence_and_preserves_order(self):
+        self.assertEqual(remove_rules(self.root, ["A"]), ["A"])
+        self.assertFalse((self.root/"A.json").exists())
+        check(self.root)
+        with self.assertRaises(ValueError):
+            check(self.root, self.base)
+        (self.root/"evidence").mkdir()
+        (self.root/"evidence/A.json").write_bytes(encode(dict(
+            action="remove",
+            digest=semantic(self.rule),
+            date="2026-12-22",
+            region="CN",
+            client="probe",
+            authorization="maintainer approved",
+            reason="connection reset",
+        )))
+        check(self.root, self.base)

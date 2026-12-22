@@ -8,14 +8,6 @@
     "lastUpdate": 1797303892628
   },
   {
-    "name": "DM84",
-    "upstream": "1a72207d3ad5cd62446d9a3a5ef1b4a67b668b04",
-    "accepted": "dea577b8311f5932f153b2e96f63578be227989cf8ca2105809595d5be2ba7e1",
-    "local": "dea577b8311f5932f153b2e96f63578be227989cf8ca2105809595d5be2ba7e1",
-    "version": "1.5",
-    "lastUpdate": 1797303892628
-  },
-  {
     "name": "giriGiriLove",
     "upstream": "1a72207d3ad5cd62446d9a3a5ef1b4a67b668b04",
     "accepted": "5b5f016e91dc5cd211875e839fb6285c12ff54de98c1d54025c3bc9c1c475f52",
@@ -46,5 +38,29 @@
     "local": "2e03d2f8bc315112c2c0f60658e8049142e9f92e00f6942b7962a5db28ba18bc",
     "version": "1.1",
     "lastUpdate": 1797303892628
+  },
+  {
+    "name": "cyfz",
+    "upstream": "c825b5b49d1628c4d56687f619da5ce740a17cae",
+    "accepted": "d1121b0259a9a4e667d53fdd06380cbf733c99c135515f6c64672e2b02df0a2b",
+    "local": "d1121b0259a9a4e667d53fdd06380cbf733c99c135515f6c64672e2b02df0a2b",
+    "version": "1.1",
+    "lastUpdate": 1797828636000
+  },
+  {
+    "name": "mifun",
+    "upstream": "c825b5b49d1628c4d56687f619da5ce740a17cae",
+    "accepted": "c2cd5284457a4f7d1c74e439945f85bfc6926a859a9f9877ef9147fa8f1cfabb",
+    "local": "c2cd5284457a4f7d1c74e439945f85bfc6926a859a9f9877ef9147fa8f1cfabb",
+    "version": "1.1",
+    "lastUpdate": 1797828636000
+  },
+  {
+    "name": "lzizy",
+    "upstream": "c825b5b49d1628c4d56687f619da5ce740a17cae",
+    "accepted": "47c6397e1b7abe2ee74426c36e82506f73f0097e9b5c9a9a0e70410b64559d71",
+    "local": "47c6397e1b7abe2ee74426c36e82506f73f0097e9b5c9a9a0e70410b64559d71",
+    "version": "1.0.2",
+    "lastUpdate": 1797828636000
   }
 ]

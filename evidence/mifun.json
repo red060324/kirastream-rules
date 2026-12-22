@@ -1,0 +1,13 @@
+{
+  "digest": "c2cd5284457a4f7d1c74e439945f85bfc6926a859a9f9877ef9147fa8f1cfabb",
+  "upstream": "c825b5b49d1628c4d56687f619da5ce740a17cae",
+  "date": "2026-12-22",
+  "region": "CN",
+  "client": "KiraStream XPath rule engine probe",
+  "authorization": "Upstream Predidit/KazumiRules MIT license verified; maintainer approved adding verified sources",
+  "search": "Positive query returned 4 scoped hl-item-title search results (~1.10s)",
+  "empty": "Nonexistent keyword query returned 0 scoped hl-item-title results",
+  "episode": "Detail page returned 19 playable episode links across road blocks",
+  "route": "8 road blocks parsed from detail page",
+  "firstFrame": "Episode play page returned HTTP 200 (66766B) with valid player_aaaa payload for WebView sniffer"
+}
