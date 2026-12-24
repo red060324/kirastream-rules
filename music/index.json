@@ -48,6 +48,38 @@
     "sha256": "32354bd9c539e15c96cf3c3bbeff862ea446b17097eb40730ed0a14b3f400cee"
   },
   {
+    "id": "dialen",
+    "name": "Dialen 音源",
+    "version": "1.0.11",
+    "url": "sources/dialen.js",
+    "author": "Dialen",
+    "description": "多平台验真音源（实测网易/酷我/酷狗可播）",
+    "platforms": [
+      "wy",
+      "tx",
+      "kw",
+      "kg",
+      "mg"
+    ],
+    "sha256": "c7e918a1a2008874752a6f7439694bfe3e1320aab0a500bcf6cb8969bb81e64d"
+  },
+  {
+    "id": "kh",
+    "name": "K×H 聚合音源",
+    "version": "1.7.17",
+    "url": "sources/kh.js",
+    "author": "HYW & Koneko",
+    "description": "多平台高音质音源（实测网易/QQ/酷我无损可播）",
+    "platforms": [
+      "wy",
+      "tx",
+      "kw",
+      "kg",
+      "mg"
+    ],
+    "sha256": "5c0fd239110e4835533d7f289ad895cae2ded3917af501db0650f08f592265ea"
+  },
+  {
     "id": "qingliang",
     "name": "轻量音源",
     "version": "2.1.0",
@@ -61,5 +93,37 @@
       "kg"
     ],
     "sha256": "f5d589c4ebe583800b25fe12e35dfd4f807f1758bfbea83054df4b9a4f95aa29"
+  },
+  {
+    "id": "feichangdao",
+    "name": "非常刀音源",
+    "version": "5.0.0",
+    "url": "sources/feichangdao.js",
+    "author": "社区维护",
+    "description": "轻量快速音源（实测网易/酷我无损可播）",
+    "platforms": [
+      "wy",
+      "tx",
+      "kw",
+      "kg",
+      "mg"
+    ],
+    "sha256": "49486cab064e64d5ad63723e670c44ee55eadadcc790ccf493351fbde64284d7"
+  },
+  {
+    "id": "qdy",
+    "name": "全豆要聚合音源",
+    "version": "9.7.0",
+    "url": "sources/qdy.js",
+    "author": "全豆要",
+    "description": "社区聚合音源（实测QQ/酷我可播）",
+    "platforms": [
+      "wy",
+      "tx",
+      "kw",
+      "kg",
+      "mg"
+    ],
+    "sha256": "ee8470a3752be598b1215209b6f4ffd7fd53af67d54a8b458cebe110e5610911"
   }
 ]
