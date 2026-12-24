@@ -1,0 +1,65 @@
+[
+  {
+    "id": "hyw",
+    "name": "HYWmusic 公益版",
+    "version": "1.3.2",
+    "url": "sources/hyw.js",
+    "author": "Ryn",
+    "description": "多平台公益聚合音源（实测网易/QQ/酷我可播）",
+    "platforms": [
+      "wy",
+      "tx",
+      "kw",
+      "kg",
+      "mg"
+    ],
+    "sha256": "aed5c0cf66239f76781a68c03958bb940ba0c73b896f52c1a1b80b5c27b3a8ba"
+  },
+  {
+    "id": "jiexiang",
+    "name": "杰翔聚合音源",
+    "version": "2.4.8",
+    "url": "sources/jiexiang.js",
+    "author": "JieXiang",
+    "description": "高速多后端聚合音源（实测网易/QQ/酷我低延迟可播）",
+    "platforms": [
+      "wy",
+      "tx",
+      "kw",
+      "kg",
+      "mg"
+    ],
+    "sha256": "088bb5d6daf0b416c01e90fe6ba011936f141ee90f11fe7aed0fd3c5b00ef563"
+  },
+  {
+    "id": "xinghai",
+    "name": "星海音乐源",
+    "version": "3.2.23",
+    "url": "sources/xinghai.js",
+    "author": "万去了了 / 科学大魔王",
+    "description": "常用多平台音源（实测网易/酷狗/酷我可播）",
+    "platforms": [
+      "wy",
+      "tx",
+      "kw",
+      "kg",
+      "mg"
+    ],
+    "sha256": "32354bd9c539e15c96cf3c3bbeff862ea446b17097eb40730ed0a14b3f400cee"
+  },
+  {
+    "id": "qingliang",
+    "name": "轻量音源",
+    "version": "2.1.0",
+    "url": "sources/qingliang.js",
+    "author": "社区维护",
+    "description": "四平台多源并行轻量音源（实测酷我/网易可播）",
+    "platforms": [
+      "wy",
+      "tx",
+      "kw",
+      "kg"
+    ],
+    "sha256": "f5d589c4ebe583800b25fe12e35dfd4f807f1758bfbea83054df4b9a4f95aa29"
+  }
+]
